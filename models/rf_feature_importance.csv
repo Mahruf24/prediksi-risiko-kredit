@@ -1,0 +1,11 @@
+Fitur,Importance
+loan_percent_income,0.20938844008299087
+loan_grade,0.16831994654795543
+person_income,0.13585892832539542
+loan_int_rate,0.10197453129357822
+person_home_ownership_RENT,0.06378142563435366
+loan_amnt,0.05627667236852742
+person_emp_length,0.041997550171655
+cb_person_cred_hist_length,0.03554552533694585
+person_age,0.03311347452772016
+person_home_ownership_MORTGAGE,0.02689701009273324

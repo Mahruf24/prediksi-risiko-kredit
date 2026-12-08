@@ -1,0 +1,24 @@
+{
+    "Logistic Regression": {
+        "Accuracy": 0.7911,
+        "Precision": 0.5149,
+        "Recall": 0.7821,
+        "F1-Score": 0.6209,
+        "ROC-AUC": 0.8642,
+        "TN": 4019,
+        "FP": 1045,
+        "FN": 309,
+        "TP": 1109
+    },
+    "Random Forest": {
+        "Accuracy": 0.9332,
+        "Precision": 0.9465,
+        "Recall": 0.7362,
+        "F1-Score": 0.8282,
+        "ROC-AUC": 0.9358,
+        "TN": 5005,
+        "FP": 59,
+        "FN": 374,
+        "TP": 1044
+    }
+}
